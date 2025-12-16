@@ -1,0 +1,6 @@
+venv\Scripts\activate
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+
+run with this
+daphne -b 127.0.0.1 -p 8000 marketstreamx.asgi:application
