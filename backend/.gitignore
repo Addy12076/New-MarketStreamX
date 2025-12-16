@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Django
+db.sqlite3
+*.log
+
+# Redis
+dump.rdb
+
+# Environment
+.env
