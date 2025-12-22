@@ -1,12 +1,12 @@
-# Virtual environment
-venv/
-
-# Django
+# Database
 db.sqlite3
-*.log
 
 # Redis
 dump.rdb
 
-# Environment
-.env
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc

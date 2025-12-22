@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+backend/venv/
+
+# Database
+db.sqlite3
+backend/db.sqlite3
+
+# Redis
+dump.rdb
+backend/dump.rdb
